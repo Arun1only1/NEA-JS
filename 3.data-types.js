@@ -37,4 +37,4 @@ let person = {
   collegeName: null,
 };
 
-console.log(person);
+// console.log(person);
